@@ -27,9 +27,3 @@ System Inmobil permite administrar propiedades, seguir consultas y gestionar alq
 | Alquileres | Preparación de contratos, garantías, inspecciones, reajustes y renovaciones. |
 | Cobranzas | Saldos por contrato, pagos parciales y rendiciones a propietarios. |
 | Dirección | Indicadores por sucursal y permisos del equipo. |
-
----
-
-**Portfolio only · Presentación del producto**
-
-Source code and installers are private. El código y los instaladores son privados.
