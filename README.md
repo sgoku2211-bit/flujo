@@ -1,6 +1,7 @@
-# Flujo
+<p align="center"><img src="assets/flujo.svg" alt="Flujo" width="52" /></p>
 
-**Gestión inmobiliaria · Real estate operations**
+<h1 align="center">Flujo</h1>
+<p align="center"><strong>Gestión inmobiliaria · Real estate operations</strong></p>
 
 Flujo reúne la cartera de propiedades, el seguimiento comercial, las visitas, los alquileres y la gestión económica en un mismo espacio de trabajo. Cada equipo puede consultar la información según la inmobiliaria, sucursal y permisos asignados.
 
